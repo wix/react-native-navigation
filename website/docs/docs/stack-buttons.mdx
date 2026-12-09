@@ -20,7 +20,7 @@ On Android, use the [showAsAction](#showasaction) options to control when the bu
 
 Left buttons behave like right buttons with two caveats on Android:
 
-- Only a single left button is alowed
+- Only a single left button is allowed
 - Textual left button isn't supported
 
 # Using a react component in a button
@@ -34,7 +34,7 @@ To do so, you'll first need to register the view with Navigation, just like you 
 Navigation.registerComponent('ButtonComponent', () => require('./ButtonComponent'));
 ```
 
-Now you can create buttons which use the component registered with `'ButtonComponent'` as thier custom view:
+Now you can create buttons which use the component registered with `'ButtonComponent'` as their custom view:
 
 ```js
 topBar: {
@@ -53,7 +53,7 @@ topBar: {
 
 ## Updating props of custom buttons
 
-To update props of a mounted compoennt used as a button, you'll first need to assign it a unique id, then call the `Navigation.updateProps()` command with the id.
+To update props of a mounted component used as a button, you'll first need to assign it a unique id, then call the `Navigation.updateProps()` command with the id.
 
 Calling the updateProps command will trigger React's component lifecycle methods related to [props update](https://reactjs.org/docs/react-component.html#updating)
 
